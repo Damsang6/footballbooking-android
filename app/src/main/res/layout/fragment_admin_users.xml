@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="8dp">
+
+    <!-- ===== TITLE ===== -->
+    <TextView
+        android:text="Quản lý người dùng"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"/>
+
+
+    <!-- ===== TABLE HEADER (MATCH ITEM) ===== -->
+    <LinearLayout
+        android:layout_marginTop="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="10dp"
+        android:gravity="center_vertical"
+        android:background="#EEEEEE">
+
+        <!-- ID -->
+        <TextView
+            android:layout_width="36dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="ID"
+            android:textStyle="bold"
+            android:textSize="12sp"
+            android:textColor="#424242"
+            android:layout_marginEnd="8dp"/>
+
+        <!-- AVATAR -->
+        <TextView
+            android:layout_width="40dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="AVT"
+            android:textStyle="bold"
+            android:textSize="12sp"
+            android:textColor="#424242"
+            android:layout_marginEnd="12dp"/>
+
+        <!-- INFO -->
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="THÔNG TIN"
+            android:textStyle="bold"
+            android:textSize="12sp"
+            android:textColor="#424242"/>
+
+        <!-- ROLE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="VAI TRÒ"
+            android:textStyle="bold"
+            android:textSize="12sp"
+            android:textColor="#424242"
+            android:layout_marginEnd="8dp"/>
+
+        <!-- ACTION -->
+        <TextView
+            android:layout_width="78dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="HÀNH ĐỘNG"
+            android:textStyle="bold"
+            android:textSize="12sp"
+            android:textColor="#424242"/>
+    </LinearLayout>
+
+
+    <!-- ===== LIST ===== -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvUsers"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <!-- ===== FAB ===== -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAddUser"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end|bottom"
+        android:layout_margin="16dp"
+        app:srcCompat="@drawable/ic_add"
+        android:contentDescription="Add user"/>
+
+</LinearLayout>

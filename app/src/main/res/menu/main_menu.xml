@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Sắp xếp -->
+    <item
+        android:id="@+id/action_sort"
+        android:icon="@drawable/ic_sort"
+        android:title="Sắp xếp"
+        app:showAsAction="always"/>
+
+    <!-- Thông báo -->
+    <item
+        android:id="@+id/action_notify"
+        android:icon="@drawable/ic_notification"
+        android:title="Lịch sử giao dịch"
+        app:showAsAction="always"/>
+</menu>

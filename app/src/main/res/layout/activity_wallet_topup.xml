@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ocean_light"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- ================= WALLET BALANCE ================= -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="@android:color/white">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:text="💰 Số dư ví"
+                    android:textSize="14sp"
+                    android:textColor="#666"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+
+                <TextView
+                    android:id="@+id/tvWalletBalance"
+                    android:text="0 VND"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textColor="#2E7D32"
+                    android:layout_marginTop="6dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- ================= CHỌN MỆNH GIÁ ================= -->
+        <TextView
+            android:text="Chọn mệnh giá"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"
+            android:textColor="#000"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp"
+            android:weightSum="3">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn100k"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="100K"
+                app:cornerRadius="12dp"
+                app:backgroundTint="#1976D2"
+                android:textColor="@android:color/white"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn200k"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginHorizontal="8dp"
+                android:text="200K"
+                app:cornerRadius="12dp"
+                app:backgroundTint="#1976D2"
+                android:textColor="@android:color/white"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn500k"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="500K"
+                app:cornerRadius="12dp"
+                app:backgroundTint="#1976D2"
+                android:textColor="@android:color/white"/>
+        </LinearLayout>
+
+        <!-- ================= SỐ TIỀN ĐANG CHỌN ================= -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="#E3F2FD">
+
+            <TextView
+                android:id="@+id/tvSelectedAmount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Số tiền nạp: 0 VND"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="#1976D2"
+                android:padding="12dp"/>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- ================= NHẬP TÙY Ý ================= -->
+        <TextView
+            android:text="Hoặc nhập số tiền"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"
+            android:textColor="#000"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <EditText
+                android:id="@+id/etCustomAmount"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:hint="Nhập số tiền"
+                android:inputType="number"
+                android:padding="12dp"
+                android:background="@drawable/bg_input"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCustom"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:text="Chọn"
+                android:layout_marginStart="8dp"
+                app:cornerRadius="12dp"
+                app:backgroundTint="#455A64"
+                android:textColor="@android:color/white"/>
+        </LinearLayout>
+
+        <!-- ================= BUTTON NẠP TIỀN ================= -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTopup"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Nạp tiền"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="28dp"
+            app:cornerRadius="14dp"
+            app:backgroundTint="#2E7D32"
+            android:textColor="@android:color/white"/>
+
+    </LinearLayout>
+</ScrollView>

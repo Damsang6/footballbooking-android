@@ -1,0 +1,84 @@
+{
+  "project_info": {
+    "project_number": "111429332456",
+    "project_id": "footballbookingapp-5272f",
+    "storage_bucket": "footballbookingapp-5272f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:111429332456:android:e4e97e82e1b29e9b04085d",
+        "android_client_info": {
+          "package_name": "com.example.footballbooking"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "111429332456-1a87q41450ms2heaquqovskldjdg0sn8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.footballbooking",
+            "certificate_hash": "cd0dc600660019e21cfe21829c5c4668530c79b0"
+          }
+        },
+        {
+          "client_id": "111429332456-kkor1nac4ek092vlr7umf57o5btb0gvt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxAWRNiDltr-DKHaiwRF8qA7ZL2PAnIS8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "111429332456-kkor1nac4ek092vlr7umf57o5btb0gvt.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:111429332456:android:943c512c7876be9004085d",
+        "android_client_info": {
+          "package_name": "com.example.footballbookingapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "111429332456-b4qr79kuosbg9amaqt54ql5cqaupadra.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.footballbookingapp",
+            "certificate_hash": "cd0dc600660019e21cfe21829c5c4668530c79b0"
+          }
+        },
+        {
+          "client_id": "111429332456-kkor1nac4ek092vlr7umf57o5btb0gvt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxAWRNiDltr-DKHaiwRF8qA7ZL2PAnIS8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "111429332456-kkor1nac4ek092vlr7umf57o5btb0gvt.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

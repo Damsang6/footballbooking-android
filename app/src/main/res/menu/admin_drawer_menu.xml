@@ -1,0 +1,63 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Main navigation -->
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/navigation_admin_home"
+            android:title="Trang chủ"
+            android:icon="@drawable/ic_home"
+            app:showAsAction="ifRoom"/>
+        <item
+            android:id="@+id/navigation_admin_bookings"
+            android:title="Quản Lý Đặt Sân"
+            android:icon="@drawable/ic_booking"
+            app:showAsAction="ifRoom"/>
+        <item
+            android:id="@+id/navigation_admin_fields"
+            android:title="Quản Lý Sân Bóng"
+            android:icon="@drawable/ic_field"
+            app:showAsAction="ifRoom"/>
+
+        <item
+            android:id="@+id/navigation_admin_services"
+            android:icon="@drawable/ic_service"
+            android:title="Quản Lý Dịch vụ" />
+
+        <item
+            android:id="@+id/navigation_admin_users"
+            android:title="Quản Lý Người Dùng"
+            android:icon="@drawable/ic_profile"
+            app:showAsAction="ifRoom"/>
+        <item
+            android:id="@+id/navigation_admin_wallet"
+            android:title="Quản Lý Duyệt Nạp Tiền"
+            android:icon="@drawable/ic_wallet"
+            app:showAsAction="ifRoom"/>
+        <item
+            android:id="@+id/navigation_admin_reviews"
+            android:title="Quản Lý Đánh Giá"
+            android:icon="@drawable/ic_review"/>
+
+        <item
+            android:id="@+id/navigation_admin_revenue"
+            android:title="Thống Kê Doanh Thu"
+            android:icon="@drawable/ic_revenue"
+            app:showAsAction="ifRoom"/>
+    </group>
+
+    <!-- Account menu -->
+    <item
+        android:id="@+id/navigation_admin_account"
+        android:title="Tài khoản"
+        android:icon="@drawable/ic_person"
+        app:showAsAction="never">
+        <menu>
+            <item
+                android:id="@+id/navigation_admin_logout"
+                android:title="Đăng xuất"
+                android:icon="@drawable/ic_logout"/>
+        </menu>
+    </item>
+
+</menu>

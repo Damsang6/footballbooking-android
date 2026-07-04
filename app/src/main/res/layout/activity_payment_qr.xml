@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrollView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/white"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Tiêu đề -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Thanh toán đặt sân"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"
+            android:textColor="@color/black" />
+
+        <!-- Số tiền cọc -->
+        <TextView
+            android:id="@+id/tvAmount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cọc 30%: 0 VNĐ"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Ảnh QR -->
+        <ImageView
+            android:id="@+id/imgQR"
+            android:layout_width="250dp"
+            android:layout_height="250dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="QR Code"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/rounded_border" />
+
+        <!-- Nút xác nhận đã thanh toán (tùy chọn) -->
+        <Button
+            android:id="@+id/btnPaid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Đã thanh toán"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/green"
+            android:padding="12dp"
+            android:layout_marginTop="16dp"
+            android:visibility="visible" />
+
+        <!-- Gợi ý nếu muốn thêm nút đóng -->
+        <Button
+            android:id="@+id/btnClose"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Đóng"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/red"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</ScrollView>

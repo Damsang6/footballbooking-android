@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/admin_nav_graph"
+    app:startDestination="@id/navigation_admin_home">
+
+    <fragment
+        android:id="@+id/navigation_admin_home"
+        android:name="com.example.footballbooking.ui.admin.AdminHomeFragment"
+        android:label="Trang chủ" />
+
+    <fragment
+        android:id="@+id/navigation_admin_bookings"
+        android:name="com.example.footballbooking.ui.admin.AdminBookingsFragment"
+        android:label="Quản Lý Đặt sân" />
+
+    <fragment
+        android:id="@+id/navigation_admin_fields"
+        android:name="com.example.footballbooking.ui.admin.AdminFieldsFragment"
+        android:label="Quản Lý Sân bóng" />
+
+    <fragment
+        android:id="@+id/navigation_admin_services"
+        android:name="com.example.footballbooking.ui.admin.AdminServiceFragment"
+        android:label="Quản lý dịch vụ" />
+
+    <fragment
+        android:id="@+id/navigation_admin_users"
+        android:name="com.example.footballbooking.ui.admin.AdminUsersFragment"
+        android:label="Quản Lý Người dùng" />
+
+    <fragment
+        android:id="@+id/navigation_admin_wallet"
+        android:name="com.example.footballbooking.ui.admin.AdminWalletFragment"
+        android:label="Quản Lý Nạp Tiền" />
+    <fragment
+        android:id="@+id/navigation_admin_reviews"
+        android:name="com.example.footballbooking.ui.admin.AdminReviewFragment"
+        android:label="Quản lý đánh giá" />
+
+    <fragment
+        android:id="@+id/navigation_admin_revenue"
+        android:name="com.example.footballbooking.ui.admin.RevenueFragment"
+        android:label="Thống kê doanh thu" />
+
+</navigation>

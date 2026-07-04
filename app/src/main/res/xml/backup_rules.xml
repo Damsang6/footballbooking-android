@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude shared preferences that contain Gson data -->
+    <exclude domain="sharedpref" path="football_booking_pref.xml"/>
+</full-backup-content>

@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/ocean_light">
+
+
+    <!-- ================= HEADER ================= -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_home_header"
+        android:elevation="6dp">
+
+        <!-- Search -->
+        <EditText
+            android:id="@+id/edtSearch"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:hint="🔍 Tìm sân, địa chỉ..."
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:textColor="#222"
+            android:textColorHint="#999"
+            android:background="@drawable/bg_search"
+            android:singleLine="true"
+            android:imeOptions="actionSearch"/>
+
+        <!-- Filter -->
+        <ImageView
+            android:id="@+id/btnFilter"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:layout_marginStart="8dp"
+            android:padding="9dp"
+            android:background="@drawable/bg_circle_light"
+            android:src="@drawable/ic_sort"
+            app:tint="#4CAF50"/>
+
+        <!-- Notify -->
+        <FrameLayout
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:layout_marginStart="8dp">
+
+            <ImageView
+                android:id="@+id/btnNotify"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="9dp"
+                android:background="@drawable/bg_circle_light"
+                android:src="@drawable/ic_notification"
+                app:tint="#FF9800"/>
+
+        </FrameLayout>
+
+    </LinearLayout>
+
+
+    <!-- ================= CONTENT ================= -->
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/swipeRefresh"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingBottom="16dp">
+
+
+                <!-- ================= LOADING ================= -->
+                <ProgressBar
+                    android:id="@+id/progressBar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="20dp"
+                    android:visibility="gone"/>
+
+
+                <!-- ================= EMPTY ================= -->
+                <TextView
+                    android:id="@+id/tvEmpty"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Không có sân bóng"
+                    android:textSize="16sp"
+                    android:textColor="@color/gray"
+                    android:gravity="center"
+                    android:padding="24dp"
+                    android:visibility="gone"/>
+
+
+                <!-- ================= NEAR ================= -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="📍 Sân gần bạn"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:textColor="#222"
+                    android:paddingStart="12dp"
+                    android:paddingTop="12dp"/>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvNear"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"
+                    android:overScrollMode="never"/>
+
+
+                <!-- ================= HOT ================= -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🔥 Sân nổi bật"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:textColor="#222"
+                    android:paddingStart="12dp"
+                    android:paddingTop="16dp"/>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvHot"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"
+                    android:overScrollMode="never"/>
+
+
+                <!-- ================= SUGGEST ================= -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="⭐ Sân đề xuất"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:textColor="#222"
+                    android:paddingStart="12dp"
+                    android:paddingTop="16dp"/>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvSuggest"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"/>
+
+
+            </LinearLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+</LinearLayout>
